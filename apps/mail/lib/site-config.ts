@@ -1,15 +1,15 @@
-const TITLE = 'Zero';
+const TITLE = 'Zero · nopilot';
 const DESCRIPTION =
-  'Experience email the way you want with 0 - the first open source email app that puts your privacy and safety first.';
+  'Email, without you in the loop. Part of Zero — the nopilot productivity suite that learns your patterns and works for you.';
 
 export const siteConfig = {
   title: TITLE,
   description: DESCRIPTION,
   icons: {
-    icon: '/favicon.ico',
+    icon: '/favicon.svg',
   },
   applicationName: 'Zero',
-  creator: '@nizzyabi @bruvimtired @ripgrim @needleXO @dakdevs @mrgsub',
+  creator: 'nopilot',
   openGraph: {
     title: TITLE,
     description: DESCRIPTION,
